@@ -1,7 +1,9 @@
 # Hi there, I'm Jimoh Sikiru Adebayo 👋
 
-### ☁️ Platform & DevOps Engineer | B.Eng Electrical & Electronics
-I am a **CKA-Certified Engineer** based in the UK, specialising in building resilient, self-healing infrastructure. With a background in ISP Network Engineering and Electrical Engineering, I bridge the gap between physical hardware and cloud-native orchestration.
+### ☁️ Platform, DevOps & SRE Engineer | B.Eng Electrical & Electronics
+
+I am a **Google Cloud PCA & CKA-certified engineer** based in the UK, specialising in building resilient, self-healing infrastructure. With a background in ISP Network Engineering and Electrical Engineering, I bridge the gap between physical hardware and cloud-native orchestration.
+
 
 ---
 
