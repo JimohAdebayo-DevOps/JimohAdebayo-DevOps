@@ -6,25 +6,32 @@ I am a **CKA-Certified Engineer** based in the UK, specialising in building resi
 ---
 
 ### 🏆 Certifications
-![CKA](https://www.credly.com/badges/fea9d692-4ee3-43d7-bf00-f72242a8ba2b/public_url) 
-![GCP](https://www.credly.com/badges/79e08c57-f69f-4865-a0a0-3ae6129d906f/public_url)
+
+[![Google Cloud PCA](https://img.shields.io/badge/Google%20Cloud-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.credly.com/badges/b4038e38-2c6c-44f4-b40f-337b0dd0b5f2/public_url)
+[![CKA](https://img.shields.io/badge/CNCF-CKA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/fea9d692-4ee3-43d7-bf00-f72242a8ba2b/public_url)
+[![Google Cloud ACE](https://img.shields.io/badge/Google%20Cloud-Associate%20Cloud%20Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.credly.com/badges/79e08c57-f69f-4865-a0a0-3ae6129d906f/public_url)
 
 ---
 
 ### 🚀 Current Project
-**[SRE Self-Healing Kubernetes Cluster](https://github.com/JimohAdebayo-DevOps/sre-self-healing-k8s)**
-*Building an autonomous monitoring stack using ArgoCD, Prometheus, and n8n.*
+
+**[SRE Self-Healing Kubernetes Platform](https://github.com/JimohAdebayo-DevOps/sre-self-healing-k8s)**  
+*Zero-ClickOps hybrid Kubernetes platform on a 3-node Proxmox VE cluster with Azure AKS and GKE extensions—using Argo CD App-of-Apps, Cilium, HashiCorp Vault/ESO, Keycloak OIDC, Terraform, Sentinel, Prometheus/Grafana, and sovereign AI workloads (Ollama/Open-WebUI).*
 
 ---
 
-### 📫 Connect with me:
-[![LinkedIn](https://www.linkedin.com/in/sikiru-jimoh-79a184145?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BcSYpDC2rQhWfZoJ3V1EUtw%3D%3D)
+### 📫 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sikiru-jimoh-79a184145/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sikiru@sikiru.co.uk)
 
 ---
 
 ### 🛠️ Tech Stack
-**Cloud:** Kubernetes, Docker, Helm, GCP  
-**Networking:** IP Networking, Mikrotik, Ubiquiti  
-**Automation:** Python, Bash, n8n, ArgoCD  
-**Monitoring:** Prometheus, Grafana, Longhorn
+
+**Cloud & Infrastructure:** Kubernetes, Proxmox VE, Google Cloud (GCP), Azure, AWS, Docker, Helm  
+**GitOps & IaC:** Argo CD, Terraform, HashiCorp Sentinel, Jenkins (JCasC)  
+**Security & IAM:** HashiCorp Vault, External Secrets Operator (ESO), Keycloak (OIDC), OAuth2-Proxy, Cert-Manager  
+**Networking & Edge:** Cilium (eBPF), MetalLB, NGINX Ingress, Cloudflare Tunnels, IP Networking, MikroTik, Ubiquiti  
+**Storage & Data:** Longhorn, PostgreSQL, InfluxDB, Mosquitto MQTT  
+**Observability & Automation:** Prometheus, Grafana, Python, Bash, n8n
